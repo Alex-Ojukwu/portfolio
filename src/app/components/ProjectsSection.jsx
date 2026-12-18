@@ -6,7 +6,7 @@ import { motion, useInView } from "framer-motion";
 
 const projectsData = [
   {
-    id: 1,
+    id: 7,
     title: "React Portfolio Website",
     description: "Personal portfolio built with React and modern UI patterns.",
     image: "/images/projects/portfolio.jpeg",
@@ -15,7 +15,7 @@ const projectsData = [
     previewUrl: "/",
   },
   {
-    id: 2,
+    id: 6,
     title: "Photography Portfolio Website",
     description: "A clean, visual-first portfolio for photography work.",
     image: "/images/projects/2.png",
@@ -24,7 +24,7 @@ const projectsData = [
     previewUrl: "/",
   },
   {
-    id: 4,
+    id: 5,
     title: "Doctor's Booking Application",
     description: "Full-stack appointment scheduling system for clinics.",
     image: "/images/projects/Doctor_Appointment.jpeg",
@@ -33,7 +33,7 @@ const projectsData = [
     previewUrl: "/",
   },
   {
-    id: 5,
+    id: 4,
     title: "Flower",
     description: "3D flower graphics design created using Blender.",
     image: "/images/projects/flower.png",
@@ -42,7 +42,7 @@ const projectsData = [
     previewUrl: "/",
   },
   {
-    id: 6,
+    id: 2,
     title: "CafeRoute",
     description: "A food delivery management system for ordering and tracking meals.",
     image: "/images/projects/cafe_route.jpeg",
@@ -51,7 +51,7 @@ const projectsData = [
     previewUrl: "https://cafe-route.vercel.app/login",
   },
   {
-    id: 7,
+    id: 3,
     title: "Biometrics Registration",
     description: "Cafeteria system using fingerprint biometric authentication.",
     image: "/images/projects/staff_registration.jpeg",
@@ -60,7 +60,7 @@ const projectsData = [
     previewUrl: "/",
   },
   {
-    id: 8,
+    id: 1,
     title: "Xylo AI",
     description: "AI interview assistant with emotion detection and avatar live video feed.",
     image: "/images/projects/new_homepage.jpeg",
