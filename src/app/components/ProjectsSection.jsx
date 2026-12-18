@@ -6,42 +6,15 @@ import { motion, useInView } from "framer-motion";
 
 const projectsData = [
   {
-    id: 7,
-    title: "React Portfolio Website",
-    description: "Personal portfolio built with React and modern UI patterns.",
-    image: "/images/projects/portfolio.jpeg",
-    tag: ["All", "Web"],
-    gitUrl: "https://github.com/Alex-Ojukwu/portfolio.git",
-    previewUrl: "/",
+    id: 1,
+    title: "Xylo AI",
+    description: "AI interview assistant with emotion detection and avatar live video feed.",
+    image: "/images/projects/new_homepage.jpeg",
+    tag: ["All", "AI"],
+    gitUrl: "https://github.com/Alex-Ojukwu/AI-INTERVIEWER",
+    previewUrl: "https://ai-interviewer-fawn-nine.vercel.app/",
   },
-  {
-    id: 6,
-    title: "Photography Portfolio Website",
-    description: "A clean, visual-first portfolio for photography work.",
-    image: "/images/projects/2.png",
-    tag: ["All", "Web"],
-    gitUrl: "/",
-    previewUrl: "/",
-  },
-  {
-    id: 5,
-    title: "Doctor's Booking Application",
-    description: "Full-stack appointment scheduling system for clinics.",
-    image: "/images/projects/Doctor_Appointment.jpeg",
-    tag: ["All", "Web"],
-    gitUrl: "https://github.com/Alex-Ojukwu/Doctor-Appointment",
-    previewUrl: "/",
-  },
-  {
-    id: 4,
-    title: "Flower",
-    description: "3D flower graphics design created using Blender.",
-    image: "/images/projects/flower.png",
-    tag: ["All", "Blender"],
-    gitUrl: "/",
-    previewUrl: "/",
-  },
-  {
+   {
     id: 2,
     title: "CafeRoute",
     description: "A food delivery management system for ordering and tracking meals.",
@@ -59,15 +32,48 @@ const projectsData = [
     gitUrl: "https://github.com/Alex-Ojukwu/JAVA-NETBEANS.git",
     previewUrl: "/",
   },
-  {
-    id: 1,
-    title: "Xylo AI",
-    description: "AI interview assistant with emotion detection and avatar live video feed.",
-    image: "/images/projects/new_homepage.jpeg",
-    tag: ["All", "AI"],
-    gitUrl: "https://github.com/Alex-Ojukwu/AI-INTERVIEWER",
-    previewUrl: "https://ai-interviewer-fawn-nine.vercel.app/",
+   {
+    id: 4,
+    title: "Flower",
+    description: "3D flower graphics design created using Blender.",
+    image: "/images/projects/flower.png",
+    tag: ["All", "Blender"],
+    gitUrl: "/",
+    previewUrl: "/",
   },
+  {
+    id: 5,
+    title: "Doctor's Booking Application",
+    description: "Full-stack appointment scheduling system for clinics.",
+    image: "/images/projects/Doctor_Appointment.jpeg",
+    tag: ["All", "Web"],
+    gitUrl: "https://github.com/Alex-Ojukwu/Doctor-Appointment",
+    previewUrl: "/",
+  },
+   {
+    id: 6,
+    title: "Photography Portfolio Website",
+    description: "A clean, visual-first portfolio for photography work.",
+    image: "/images/projects/2.png",
+    tag: ["All", "Web"],
+    gitUrl: "/",
+    previewUrl: "/",
+  },
+  {
+    id: 7,
+    title: "React Portfolio Website",
+    description: "Personal portfolio built with React and modern UI patterns.",
+    image: "/images/projects/portfolio.jpeg",
+    tag: ["All", "Web"],
+    gitUrl: "https://github.com/Alex-Ojukwu/portfolio.git",
+    previewUrl: "/",
+  },
+ 
+  
+ 
+ 
+  
+  
 ];
 
 const ProjectsSection = () => {
