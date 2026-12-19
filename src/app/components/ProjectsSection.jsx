@@ -41,8 +41,17 @@ const projectsData = [
     gitUrl: "/",
     previewUrl: "/",
   },
-  {
+   {
     id: 5,
+    title: "POS Inventory system",
+    description: "Point of sale tracker also used to manage inventory stocks so as to give real-time feedback and avoid making false sales of products not available ",
+    image: "/images/projects/pos_system.png",
+    tag: ["All", "Web"],
+    gitUrl: "https://github.com/TobeOf17/Exam-Project.git",
+    previewUrl: "https://exam-project-neon.vercel.app/inventory/create-ps",
+  },
+  {
+    id: 6,
     title: "Doctor's Booking Application",
     description: "Full-stack appointment scheduling system for clinics.",
     image: "/images/projects/Doctor_Appointment.jpeg",
@@ -51,7 +60,7 @@ const projectsData = [
     previewUrl: "/",
   },
    {
-    id: 6,
+    id: 7,
     title: "Photography Portfolio Website",
     description: "A clean, visual-first portfolio for photography work.",
     image: "/images/projects/2.png",
@@ -60,7 +69,7 @@ const projectsData = [
     previewUrl: "/",
   },
   {
-    id: 7,
+    id: 8,
     title: "React Portfolio Website",
     description: "Personal portfolio built with React and modern UI patterns.",
     image: "/images/projects/portfolio.jpeg",
